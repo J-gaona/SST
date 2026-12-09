@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoSST | Centro de prevención</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🛡️ TecnoSST</h1>
+    <p>Centro de prevención | TecnoSoluciones Digitales S.A.S.</p>
+    <nav>
+      <a href="#matriz">Matriz</a><a href="#pausas">Pausas activas</a>
+      <a href="#galeria">Galería</a><a href="#glosario">Glosario</a>
+      <a href="#puesto">Puesto ideal</a><a href="#qa">Lista QA</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bienvenida">
+      <h2>Seguridad y salud en el trabajo</h2>
+      <p>Herramienta para identificar peligros, prevenir riesgos y promover hábitos saludables en el trabajo.</p>
+    </section>
+
+    <section id="matriz" class="panel">
+      <h2>1. Matriz interactiva de peligros</h2>
+      <div class="filtros">
+        <select id="fArea"><option value="">Todas las áreas</option></select>
+        <select id="fTipo"><option value="">Todas las clasificaciones</option></select>
+        <select id="fNivel"><option value="">Todos los niveles</option><option>Alto</option><option>Medio</option><option>Bajo</option></select>
+      </div>
+      <div id="tablaMatriz"></div>
+    </section>
+
+    <section id="pausas" class="panel">
+      <h2>2. Pausas activas y alerta de fatiga</h2>
+      <div class="tarjetas">
+        <article><h3>Manos y muñecas</h3><p>Estira los brazos, abre y cierra las manos diez veces y realiza movimientos suaves de muñecas.</p></article>
+        <article><h3>Cuello y tronco</h3><p>Mueve lentamente el cuello hacia los lados y estira el tronco sin realizar movimientos bruscos.</p></article>
+        <article><h3>Descanso visual</h3><p>Mira un objeto situado a unos 6 metros durante 20 segundos para descansar la vista.</p></article>
+      </div>
+      <div class="temporizador">
+        <h3>Recordatorio 20-20-20</h3>
+        <p>Cada 20 minutos, mira durante 20 segundos un objeto lejano.</p>
+        <strong id="reloj">20:00</strong><br>
+        <button id="iniciar">Iniciar</button>
+        <button id="pausar">Pausar</button>
+        <button id="reiniciar">Reiniciar</button>
+        <p id="mensajeReloj">Temporizador listo.</p>
+      </div>
+      <div class="temporizador">
+        <h3>Descanso activo</h3>
+        <p>Realiza una pausa breve para caminar, cambiar de postura y estirar el cuerpo.</p>
+        <button id="descanso">Iniciar pausa de 2 minutos</button>
+        <strong id="relojDescanso"></strong>
+      </div>
+    </section>
+
+    <section id="galeria" class="panel">
+      <h2>3. Galería de peligros: antes y después</h2>
+      <p>Espacio para agregar las 20 evidencias fotográficas reales de la Actividad 6.</p>
+      <p class="aviso">Reemplaza las imágenes pendientes por tus fotografías originales. No uses estos espacios como evidencia fotográfica.</p>
+      <div id="fotos" class="galeria"></div>
+    </section>
+
+    <section id="glosario" class="panel">
+      <h2>4. Glosario de 30 términos SST</h2>
+      <input type="search" id="buscar" placeholder="Buscar un término...">
+      <div id="listaGlosario" class="tarjetas"></div>
+    </section>
+
+    <section id="puesto" class="panel">
+      <h2>5. Diseño del puesto de trabajo ideal</h2>
+      <div class="tarjetas">
+        <article><h3>Silla y postura</h3><p>Silla ajustable con apoyo lumbar, espalda apoyada, hombros relajados y pies sobre el piso o reposapiés.</p></article>
+        <article><h3>Pantalla</h3><p>Monitor frente al usuario, parte superior a la altura de los ojos o ligeramente por debajo y distancia cómoda de visualización.</p></article>
+        <article><h3>Teclado y mouse</h3><p>Ubicados cerca del cuerpo, con muñecas rectas y codos próximos al tronco.</p></article>
+        <article><h3>Mesa e iluminación</h3><p>Mesa que permita apoyar los antebrazos e iluminación suficiente, evitando reflejos y deslumbramientos.</p></article>
+        <article><h3>Cables y seguridad</h3><p>Cables organizados, conexiones en buen estado, multitomas sin sobrecarga y rutas de circulación despejadas.</p></article>
+        <article><h3>Organización del trabajo</h3><p>Prioridades claras, pausas programadas, reuniones organizadas y cargas laborales razonables.</p></article>
+      </div>
+    </section>
+
+    <section id="qa" class="panel">
+      <h2>6. Lista de chequeo QA: ergonomía y seguridad</h2>
+      <p>Evalúa cada criterio seleccionando Sí, No o No aplica. Los resultados se actualizan automáticamente.</p>
+      <div id="listaQA"></div>
+      <div class="resumen">
+        <h3>Resultado de la revisión</h3>
+        <p id="progreso">0 de 22 criterios revisados.</p>
+        <p id="hallazgos">Hallazgos pendientes: 0</p>
+        <label for="observaciones">Hallazgos y acciones correctivas:</label>
+        <textarea id="observaciones" placeholder="Describe el hallazgo, la acción correctiva, el responsable y la fecha de compromiso..."></textarea>
+        <button id="imprimir">Imprimir lista QA</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© 2026 TecnoSST | TecnoSoluciones Digitales S.A.S. | Proyecto académico SENA</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
