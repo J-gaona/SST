@@ -70,23 +70,31 @@ descanso.onclick=()=>{
   },1000);
 };
 
-// Galería: 20 espacios para fotografías reales de Actividad 6
-for(let i=1;i<=20;i++){
-  const n=String(i).padStart(2,"0");
-  const tarjeta=document.createElement("article");
-  tarjeta.className="foto";
-  tarjeta.innerHTML=`<h3>Situación ${i}</h3>
-    <p><b>Antes:</b> peligro identificado</p>
-    <img src="assets/foto-${n}-antes.jpg" alt="Foto antes ${i}">
-    <small>Archivo: foto-${n}-antes.jpg</small>
-    <p><b>Después:</b> medida de mejora</p>
-    <img src="assets/foto-${n}-despues.jpg" alt="Foto después ${i}">
-    <small>Archivo: foto-${n}-despues.jpg</small>`;
-  tarjeta.querySelectorAll("img").forEach(img=>{
-    img.onerror=()=>{img.alt="Fotografía pendiente de agregar";img.style.display="none";};
-  });
+// Galería: 10 fotografías que reúnen el antes y el después de cada situación.
+const evidencias = [
+  ["Almacenamiento desordenado", "foto-01.jpeg"],
+  ["Cables desorganizados", "foto-02.jpeg"],
+  ["Equipos mal ubicados", "foto-03.jpeg"],
+  ["Falta de señalización", "foto-04.jpeg"],
+  ["Iluminación deficiente", "foto-05.jpeg"],
+  ["Instalaciones eléctricas inseguras", "foto-06.jpeg"],
+  ["Mala postura frente al computador", "foto-07.jpeg"],
+  ["Pasillos obstruidos", "foto-08.jpeg"],
+  ["Puesto de trabajo desorganizado", "foto-09.jpeg"],
+  ["Residuos acumulados", "foto-10.jpeg"]
+];
+
+evidencias.forEach(([titulo, archivo], indice) => {
+  const tarjeta = document.createElement("article");
+  tarjeta.className = "foto";
+  tarjeta.innerHTML = `
+    <h3>${indice + 1}. ${titulo}</h3>
+    <a href="${archivo}" target="_blank" rel="noopener" aria-label="Ver imagen de ${titulo}">
+      <img src="${archivo}" alt="Evidencia: ${titulo}" loading="lazy">
+    </a>
+    <small>Registro fotográfico de antes y después.</small>`;
   fotos.appendChild(tarjeta);
-}
+});
 
 // Glosario de 30 términos SST
 const glosario=[

@@ -14,7 +14,7 @@
     <nav>
       <a href="#matriz">Matriz</a><a href="#pausas">Pausas activas</a>
       <a href="#galeria">Galería</a><a href="#glosario">Glosario</a>
-      <a href="#puesto">Puesto ideal</a><a href="#qa">Lista QA</a>
+      <a href="#puesto">Puesto ideal</a><a href="#qa">Lista QA</a><a href="#evidencias">Evidencias</a>
     </nav>
   </header>
 
@@ -60,8 +60,7 @@
 
     <section id="galeria" class="panel">
       <h2>3. Galería de peligros: antes y después</h2>
-      <p>Espacio para agregar las 20 evidencias fotográficas reales de la Actividad 6.</p>
-      <p class="aviso">Reemplaza las imágenes pendientes por tus fotografías originales. No uses estos espacios como evidencia fotográfica.</p>
+      <p>Registro de las 10 evidencias fotográficas que reúnen el antes y el después de cada situación identificada en la Actividad 6.</p>
       <div id="fotos" class="galeria"></div>
     </section>
 
@@ -94,6 +93,40 @@
         <label for="observaciones">Hallazgos y acciones correctivas:</label>
         <textarea id="observaciones" placeholder="Describe el hallazgo, la acción correctiva, el responsable y la fecha de compromiso..."></textarea>
         <button id="imprimir">Imprimir lista QA</button>
+      </div>
+    </section>
+
+    <section id="evidencias" class="panel evidencias-panel">
+      <h2>7. Evidencias audiovisuales</h2>
+      <p class="intro-evidencias">Registro visual de las actividades desarrolladas en seguridad y salud en el trabajo.</p>
+      <div class="evidencias-grid">
+        <article class="evidencia-card">
+          <div class="evidencia-titulo">
+            <span class="evidencia-icono" aria-hidden="true">▶</span>
+            <div>
+              <h3>Video de la actividad 7</h3>
+              <p>Registro audiovisual de la actividad.</p>
+            </div>
+          </div>
+          <video class="evidencia-video" controls preload="metadata">
+            <source src="Caso8_SST_Video.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </article>
+
+        <article class="evidencia-card">
+          <div class="evidencia-titulo">
+            <span class="evidencia-icono imagen-icono" aria-hidden="true">▧</span>
+            <div>
+              <h3>Imagen de la actividad 8</h3>
+              <p>Plano 3D del entorno de trabajo seguro.</p>
+            </div>
+          </div>
+          <a class="imagen-evidencia-link" href="plano3d.jpg" target="_blank" rel="noopener">
+            <img class="imagen-evidencia" src="plano3d.jpg" alt="Plano 3D del entorno de trabajo de la actividad 8">
+          </a>
+          <p class="nota-imagen">Haz clic en la imagen para verla en tamaño completo.</p>
+        </article>
       </div>
     </section>
   </main>
